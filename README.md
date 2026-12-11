@@ -9,19 +9,13 @@
 <!--Intro start-->
 
 <p align="left">
-🎓 FÍSICO
+🎓 Lic. Física/ M. Ciencias Matemáticas y Estadística Aplicada
 
-💻 Usuarion de Linux Ubuntu, 5 años de experiencia programando en python (numpy, pandas, pytorch, matplotlib), C, C++ y FORTRAN90.
+💻 Usuario de Linux Ubuntu, 5 años de experiencia programando en python, C, C++ y FORTRAN90.
 
 Un par de años usando SQL, R, Excel, Tableau y PowerBI.
 
 📝 Proyectos: 
-
-Análisis de riesgo en el área inmobiliaria.
-
-Análisis de marketing y ventas de supermercados.
-
-Presentación de dashboards con KPI's.
 
 Artículo sobre la optimización del transporte de plasma mediante con redes neuronales.
 
